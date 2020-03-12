@@ -5,5 +5,5 @@
 * /var/lib/pgsql/12/data
 * systemctl start postgresql-12.service
 
-### Postgresql Create DB
+### PSQL : https://www.postgresqltutorial.com/
 * Create databse <db_name>
