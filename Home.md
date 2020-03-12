@@ -6,4 +6,6 @@
 * systemctl start postgresql-12.service
 
 ### PSQL : https://www.postgresqltutorial.com/
-* Create databse <db_name>
+* Connect to database sample1 : psql sample1 root
+* Create database: Create database <db_name>
+* https://www.postgresqltutorial.com/postgresql-cheat-sheet/
